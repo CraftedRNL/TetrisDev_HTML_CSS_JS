@@ -1,0 +1,93 @@
+:root {
+    --palette-1: #FFC800;
+    --palette-2: #F6992D;
+    --palette-3: #ED6A5A;
+    --palette-4: #A75A5A;
+    --palette-5: #60495A;
+    --palette-6: #4C7680;
+    --palette-7: #38A3A5;
+    --palette-8: #7DBA60;
+    --palette-9: #C2D11B;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #020024;
+background: linear-gradient(0deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    color: var(--palette-5);
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.grid {
+    width: 200px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.16) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.16) 1px, transparent 1px),
+        linear-gradient(180deg, var(--palette-2) 0%, var(--palette-4) 100%);
+    background-size: 20px 20px, 20px 20px, 100% 100%;
+    background-position: 0 0, 0 0, 0 0;
+    border: 5px double white;
+}
+
+.grid div {
+    height: 20px;
+    width: 20px;
+}
+
+.tetromino {
+    /* background: linear-gradient(135deg, var(--palette-7), var(--palette-8)); */
+    border: 2px ridge rgba(76, 118, 128, 0.7);
+    box-sizing: border-box;
+}
+
+.mini-grid {
+    margin-left: 50px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    background: var(--palette-3);
+    border: 5px double var(--palette-5);
+}
+
+.mini-grid div {
+    height: 20px;
+    width: 20px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom:5%;
+}
+
+button {
+    background: var(--palette-6);
+    color: var(--palette-1);
+    border: 1px solid var(--palette-5);
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--palette-7);
+}
+
+h3 {
+    margin: 0;
+}
